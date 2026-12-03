@@ -68,7 +68,7 @@ FOOT = """</main>
       <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="process.html">How we work</a></li><li><a href="https://www.zodeals.in" target="_blank" rel="noopener">ZoDeals.in ↗</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html">Privacy &amp; terms</a></li></ul></div>
       <div><h4>Reach us</h4><ul><li>+91 96429 45108</li><li>info@viratconnects.com</li><li>5th Floor, Melkiors Pride, Khanamet, Hyderabad, Telangana 500081</li></ul></div>
     </div>
-    <div class="copy"><span>© <span id="yr">2026</span> Virat Connects. All rights reserved.</span><span><a href="legal.html#privacy">Privacy policy</a> · <a href="legal.html#terms">Terms of service</a></span></div>
+    <div class="copy"><span>© <span id="yr">2026</span> Virat Connects. All rights reserved.</span><span class="credit">Built by <b>Vinay Kulkarni</b></span><span><a href="legal.html#privacy">Privacy policy</a> · <a href="legal.html#terms">Terms of service</a></span></div>
   </div>
 </footer>
 <button id="top-btn" aria-label="Back to top">↑</button>
