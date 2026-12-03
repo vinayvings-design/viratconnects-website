@@ -1,4 +1,4 @@
-import pathlib, re
+import pathlib, re, hashlib
 root = pathlib.Path(__file__).resolve().parent.parent
 src, out = root / "src", root
 out.mkdir(exist_ok=True)
@@ -83,6 +83,8 @@ for p in sorted((src / "pages").glob("*.html")):
     title, desc, key = [s.strip() for s in meta.strip("<!-- >").split("|")]
     nav = "".join(f'\n      <a href="{h}"{" aria-current=\"page\"" if k == key else ""}>{t}</a>' for k, h, t in NAV)
     html = HEAD.format(title=title, desc=desc, nav=nav, cur_contact=' aria-current="page"' if key == "contact" else "") + body + FOOT
+    ver = lambda f: hashlib.md5((src / f).read_bytes()).hexdigest()[:8]
+    html = html.replace('href="styles.css"', f'href="styles.css?v={ver("styles.css")}"').replace('src="site.js"', f'src="site.js?v={ver("site.js")}"')
     (out / p.name).write_text(html)
 for f in ("styles.css", "site.js"):
     (out / f).write_text((src / f).read_text())
