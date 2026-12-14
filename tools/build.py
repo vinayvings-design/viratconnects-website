@@ -44,7 +44,7 @@ HEAD = """<!DOCTYPE html>
 """ + SYMBOLS + """
 <header>
   <div class="nav">
-    <a href="index.html" aria-label="Virat Connects home"><svg class="logo" viewBox="0 0 520 96" role="img" aria-label="Virat Connects"><use href="#vclogo"/></svg></a>
+    <a href="index.html" class="brand" aria-label="Virat Connects home"><img class="logo" src="assets/vc-logo.png" width="900" height="166" alt="Virat Connects"></a>
     <button class="menu" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav id="mainNav">{nav}
       <a class="zo-link" href="https://www.zodeals.in" target="_blank" rel="noopener">ZoDeals ↗</a>
@@ -61,7 +61,7 @@ FOOT = """</main>
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <svg viewBox="0 0 520 96" style="height:44px;width:auto" role="img" aria-label="Virat Connects"><use href="#vclogo"/></svg>
+        <img class="flogo" src="assets/vc-logo.png" width="900" height="166" alt="Virat Connects">
         <p style="margin-top:16px;font-size:15px;max-width:30em">Digital marketing, website development and app development for businesses across India. Makers of ZoDeals.in.</p>
       </div>
       <div><h4>Services</h4><ul><li><a href="services.html#marketing">Digital marketing</a></li><li><a href="services.html#websites">Website development</a></li><li><a href="services.html#apps">App development</a></li></ul></div>
