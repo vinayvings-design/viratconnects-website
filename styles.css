@@ -47,9 +47,9 @@ header.scrolled{border-color:var(--line);box-shadow:0 8px 24px -20px rgba(0,0,0,
 .nav nav a:hover::after,.nav nav a[aria-current=page]::after{transform:scaleX(1)}
 .nav nav a[aria-current=page]{color:var(--redt)}
 
-.brand{display:inline-flex;background:#fff;border-radius:12px;padding:6px 10px;box-shadow:0 8px 20px -14px rgba(0,0,0,.45)}
-.logo{display:block;height:34px;width:auto}
-.flogo{display:block;height:58px;width:auto;background:#fff;border-radius:12px;padding:8px 12px}
+.brand{display:inline-flex}
+.logo{display:block;height:44px;width:auto}
+.flogo{display:block;height:64px;width:auto}
 .menu{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;width:46px;height:46px;color:var(--ink);cursor:pointer}
 .menu span{display:block;width:20px;height:2px;background:currentColor;margin:4px auto;transition:transform .3s,opacity .3s}
 .menu[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
